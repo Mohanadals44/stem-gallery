@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 141 188" fill="none" stroke="#576e4c" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <g id="leaf">
+      <path d="M0 0Q-6-16 7-29L9-29 9-32Q19-41 19-50Q21-42 25-36L24-34 26-32C33-15 18-5 0 0Z" fill="#edf1e9"/>
+      <path d="M0 0C8-18 20-30 19-46M5-10Q2-15 5-24M10-18Q8-25 12-31M14-25L15-33M4-8Q9-9 19-15M8-15Q17-18 23-24M13-22Q20-25 22-31M17-31L21-36" stroke-width=".7"/>
+    </g>
+    <g id="anthers">
+      <path d="M0 0Q-8-4-9-12M0 0L-4-15M0 0Q2-10 1-13M0 0L5-14M0 0L7-9" stroke-width=".85"/>
+      <path d="M-10-12l2-1M-5-15h2M0-13l2-.5M4-15l2 1M6-10l2 1" stroke-width="2.2"/>
+    </g>
+  </defs>
+  <g stroke-width="1.5">
+    <path d="M131 194Q71 144 59 72M139 198Q83 152 78 125L69 107 60 75M93 150Q72 131 36 130M118 175Q104 144 118 94M104 162Q69 151 41 161"/>
+    <use href="#leaf" transform="translate(72 133) rotate(-64) scale(.92)"/>
+    <use href="#leaf" transform="translate(51 131) rotate(-112) scale(.91)"/>
+    <use href="#leaf" transform="translate(63 156) rotate(-127) scale(.79)"/>
+    <use href="#leaf" transform="translate(110 135) rotate(-34) scale(.82)"/>
+    <use href="#leaf" transform="translate(92 146) rotate(-22) scale(1.23)"/>
+    <use href="#leaf" transform="translate(113 156) rotate(25) scale(.95)"/>
+    <path d="M118 98Q104 91 114 76Q116 68 128 66Q135 81 132 88Q129 96 118 98ZM118 98Q120 80 129 69M118 98Q126 93 136 79L131 92Q127 98 118 98ZM118 98Q109 89 108 81L117 92Q115 82 124 73"/>
+    <path d="M59 74Q69 84 87 72Q79 88 62 86Q44 92 33 80Q46 84 53 78Z"/>
+    <g fill="#edf1e9">
+      <path d="M56 51Q45 45 39 32Q32 22 37 16Q39 11 47 12C55 6 56 14 64 9Q72 7 77 16Q82 25 62 49Z"/>
+      <path d="M60 49C63 28 80 10 91 22Q92 26 96 26Q104 24 105 33Q110 42 100 46Q116 61 93 66Q76 69 60 50Z"/>
+      <path d="M58 48C74 45 98 60 93 72Q88 80 80 76C73 85 72 92 62 87Q49 89 46 79Q35 78 47 64Z"/>
+      <path d="M56 51Q34 27 24 43Q16 43 14 53Q20 63 17 69Q15 78 29 80Q44 85 54 65Z"/>
+      <path d="M57 49Q49 32 38 22Q32 18 26 22Q23 27 19 25Q10 26 11 33Q2 41 16 49Q30 55 57 49Z"/>
+    </g>
+  </g>
+  <path d="M44 17Q55 21 58 38M47 16Q51 17 52 19M58 40Q65 29 67 17M61 34Q70 24 70 17M55 36Q51 26 46 25M22 30Q33 31 43 42M22 33Q39 37 46 46M13 39Q21 47 39 48M32 39L39 43M20 57Q34 50 44 53M44 55Q31 58 22 67M43 58Q31 65 30 71M36 73Q37 67 46 61M64 64Q71 75 79 73M69 61Q82 69 88 67M61 65Q66 75 68 80M56 66Q52 76 56 79M73 45Q88 36 94 39M69 41Q76 29 84 28M75 49Q88 47 97 55M80 49Q91 51 95 56M83 35Q87 32 91 32"/>
+  <use href="#anthers" transform="translate(57 51) rotate(-14)"/>
+  <use href="#anthers" transform="translate(57 51) rotate(58)"/>
+  <use href="#anthers" transform="translate(57 51) rotate(130)"/>
+  <use href="#anthers" transform="translate(57 51) rotate(202)"/>
+  <use href="#anthers" transform="translate(57 51) rotate(274)"/>
+  <ellipse cx="57" cy="51" rx="8" ry="6" fill="#edf1e9"/>
+  <path d="M53 50h.2M54 53h.2M57 49h.2M58 52h.2M61 50h.2M57 55h.2" stroke-width="2.5"/>
+</svg>
